@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.exe
+*.binary
+kurs-backend
+.DS_Store

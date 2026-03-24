@@ -1,0 +1,5 @@
+.env
+kurs-backend
+*.exe
+*.test
+vendor/
